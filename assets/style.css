@@ -1,0 +1,43 @@
+:root{
+  --brand: #111827;
+}
+
+body{
+  background: #f7f7fb;
+}
+
+.navbar-brand{
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+.hero{
+  background: white;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.06);
+}
+
+.card{
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.06);
+}
+
+.badge-soft{
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+footer{
+  color: #6b7280;
+}
+
+.table td, .table th{
+  vertical-align: middle;
+}
+
+.small-muted{
+  color:#6b7280;
+  font-size: .92rem;
+}

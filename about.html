@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CustomHood Studio | About Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--brand);">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">CustomHood Studio</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">HOME</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">MENU</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="products.html">Products/Services</a></li>
+            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+            <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <main class="container my-4">
+    <div class="card p-4">
+      <h2 class="fw-bold mb-2">About CustomHood Studio</h2>
+      <p class="small-muted">
+        CustomHood Studio is a made-to-order e-commerce business focused on custom hoodies. Customers can order hoodies
+        for personal style, events, clubs, teams, and corporate branding. We aim to provide a simple online experience,
+        good product quality, and dependable delivery.
+      </p>
+
+      <h5 class="fw-semibold mt-3">Mission</h5>
+      <p class="small-muted mb-0">
+        To make custom hoodies easy to order online with quality materials and reliable service.
+      </p>
+
+      <h5 class="fw-semibold mt-3">Vision</h5>
+      <p class="small-muted mb-0">
+        To become a trusted local platform for customized apparel and group merchandise.
+      </p>
+    </div>
+  </main>
+
+  <footer class="container py-4">
+    <hr>
+    <div class="small-muted">© <span id="year"></span> CustomHood Studio</div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/app.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
